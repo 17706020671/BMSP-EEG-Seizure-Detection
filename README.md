@@ -1,4 +1,3 @@
-# BMSP-EEG-Seizure-Detection
 # BMSP Course Project: Epileptic Seizure Detection
 
 ## Project Overview
